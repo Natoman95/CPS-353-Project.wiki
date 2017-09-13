@@ -20,16 +20,67 @@ Each user will also be able to follow and be followed by other scholars or stude
 
 ## Domain Objects
 
-**Domain Object 1**
+**Wiki Page**
 
-Relations with Domain Objects
+Domain Object Relations
+* Knows what database or journal a link corresponds to
+* Knows what department it relates to
+
+**Department**
+
+Domain Object Relations
+* Knows about sub-topics
+* Knows about related wiki-pages
+
+**Post**
+
+Domain Object Relations
+* Knows what department the post relates to
+* Knows what database or journal a link corresponds to
 
 ## Users
 
-**User 1**
+**Student**
 
 Goals
+* To discover primary and foundational texts for a certain topic
+* To find new areas of interest within a department
+* To follow famous scholars in a field
 
-Relations with Users
+User Relations
+* Following other scholars or students
+* Institution
 
-Relations with Domain Objects
+Domain Object Relations
+* Has a few favorite departments
+* Creates posts and knows of past posts
+
+**Scholar**
+
+Goals
+* To keep up-to-date with the work being done in a field
+* To do up-keep on departmental wikis
+* To post their own work
+
+User Relations
+* Follow other scholars or students
+* Institution
+
+Domain Object Relations
+* Has a few favorite departments
+* Creates posts and knows of past posts
+
+**Institution**
+
+Goals
+* To promote its top scholars' work
+* To keep statistics on the work done under its umbrella
+* To gain new students or scholars
+
+User Relations
+* Has a list of scholars and students
+* May relate to sister institutions
+
+Domain Object Relations
+* Has many departments
+* Creates and knows of past posts
