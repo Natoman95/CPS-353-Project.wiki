@@ -1,4 +1,4 @@
-#Problem
+# Problem
 Scholars don't have a good centralized way to keep up-to-date with all the articles and books being written in their department. It's also difficult for would-be Scholars to discover the primary sources and foundational texts for a given topic without knowing someone in the field.
 
 #Solution#
