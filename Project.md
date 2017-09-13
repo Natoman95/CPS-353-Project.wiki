@@ -84,3 +84,8 @@ User Relations
 Domain Object Relations
 * Has many departments
 * Creates and knows of past posts
+
+## Possible API's
+
+I need a way for user posts including links to generate previews of the site they link to.
+https://www.linkpreview.net looks like it can do just this.
