@@ -1,1 +1,1 @@
-[[/Files/Test.png]]
+![](Files/Test.png)
