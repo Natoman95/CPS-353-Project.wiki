@@ -1,3 +1,3 @@
 Project Class Diagram
 
-![](/Files/Class-Diagram.pdf)
+![](CPS-353-Project.wiki/Files/Class-Diagram.pdf)
