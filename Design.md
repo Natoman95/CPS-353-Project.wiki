@@ -1,3 +1,3 @@
 Project Class Diagram
 
-![](/master/Files/Test.png)
+![](/Files/Class-Diagram.png)
