@@ -1,1 +1,1 @@
-[[/Files/Class-Diagram|ALT TEXT]]
+[[/Files/Class-Diagram.pdf|ALT TEXT]]
