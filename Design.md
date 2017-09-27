@@ -1,1 +1,1 @@
-[[/images/path/to/image.ext|ALT TEXT]]
+[[/Files/Class-Diagram|ALT TEXT]]
