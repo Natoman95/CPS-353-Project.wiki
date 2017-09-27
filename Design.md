@@ -1,3 +1,3 @@
 Project Class Diagram
 
-![](https://github.com/Natoman95/CPS-353-Project/wiki/raw/master/Files/Test.png)
+![](https://github.com/images/logo.png)
