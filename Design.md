@@ -1,1 +1,1 @@
-![](/Files/Class-Diagram.pdf)
+[[/images/path/to/image.ext|ALT TEXT]]
