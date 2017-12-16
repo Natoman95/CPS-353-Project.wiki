@@ -46,7 +46,7 @@
 * Login or register
 * Enter new text in any of the text fields on the profile page
 * Click the "save" button and the new data will be saved to the user
-* If you navigate away from the profile page and back again, the data will still be there unless you restart the server
+* If you navigate away from the profile page and back again, the data will persist unless you restart the server
 
 ## Navigation
 * No profile page can be reached by clicking buttons on the page or navbar without first logging in
